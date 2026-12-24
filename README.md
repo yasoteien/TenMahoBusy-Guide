@@ -22,7 +22,7 @@
 ## ゲームについて
 
 - ポメラ DM250 版：[ポメラ DM250 用の SD イメージ](https://github.com/yasoteien/pomera-dm250-image/releases/latest)に収録しています。第6章は、最新版の SD イメージで遊べます。
-- iOS 版：[App Store](https://apps.apple.com/jp/app/id6819600771) で配信しています。第6章は準備中です。
+- iPhone・iPad 版：[App Store](https://apps.apple.com/jp/app/id6819600771) で配信しています。第6章は、バージョン 6.0.0 以降で遊べます。
 
 ## ご利用について
 
